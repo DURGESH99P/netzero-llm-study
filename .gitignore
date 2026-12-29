@@ -1,0 +1,6 @@
+.env
+.venv/
+reports/*.pdf
+.ipynb_checkpoints/
+results/
+.DS_Store

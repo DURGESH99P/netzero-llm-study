@@ -1,0 +1,8 @@
+crewai==1.15.54
+jupyterlab==4.7.0
+openai==2.54.0
+pandas==3.1.2
+pymupdf==2.3
+python-dotenv==1.2.5
+rank-bm25==0.2.2
+sentence-transformers==6.3.0
